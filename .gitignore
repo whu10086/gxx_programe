@@ -1,69 +1,144 @@
-# Prerequisites
+# =========================
+# C / C++ dependencies
+# =========================
 *.d
 
-# Compiled Object files
+# =========================
+# Compiled object files
+# =========================
 *.slo
 *.lo
 *.o
 *.obj
 
-# Precompiled Headers
+# =========================
+# Precompiled headers
+# =========================
 *.gch
 *.pch
+*.ipch
 
-# Linker files
+# =========================
+# Linker and debugger files
+# =========================
 *.ilk
-
-# Debugger Files
 *.pdb
+*.idb
+*.exp
 
-# Compiled Dynamic libraries
+# =========================
+# Dynamic libraries
+# =========================
 *.so
+*.so.*
 *.dylib
 *.dll
-*.so.*
 
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
+# =========================
+# Static libraries
+# =========================
 *.lai
 *.la
 *.a
 *.lib
 
+# =========================
 # Executables
+# =========================
 *.exe
 *.out
 *.app
 
-# Build directories
+# =========================
+# Fortran module files
+# =========================
+*.mod
+*.smod
+
+# =========================
+# Visual Studio local files
+# =========================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# =========================
+# Visual Studio build output
+# =========================
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bin/
+obj/
+out/
+ipch/
+
+# =========================
+# Visual Studio intermediate files
+# =========================
+*.tlog
+*.lastbuildstate
+
+# =========================
+# General build directories
+# =========================
 build/
 Build/
 build-*/
 
+# =========================
 # CMake generated files
+# =========================
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
 install_manifest.txt
 compile_commands.json
 
+# 如果你们自己编写 Makefile，请不要忽略它
+# Makefile
+
+# =========================
 # Temporary files
+# =========================
 *.tmp
+*.temp
 *.log
 *.bak
 *.swp
+*.swo
+*~
 
-# vcpkg
-vcpkg_installed/
-
-# debug information files
-*.dwo
-
-# test output & cache
+# =========================
+# Test output and cache
+# =========================
 Testing/
 .cache/
+
+# =========================
+# vcpkg
+# =========================
+vcpkg_installed/
+
+# =========================
+# Debug information files
+# =========================
+*.dwo
+
+# =========================
+# Other IDE files
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# Operating system files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
